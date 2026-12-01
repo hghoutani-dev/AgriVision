@@ -1,0 +1,22 @@
+# Environnement virtuel local (1,56 Go, contient _pywrap_tensorflow_internal.pyd = 697 Mo > limite GitHub 100 Mo)
+Mode_CNN/venv/
+venv/
+.venv/
+
+# Caches Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Fichiers temporaires Office / Word
+~$*
+*.tmp
+
+# Dataset PlantVillage (54 305 images / ~811 Mo)
+Mode_CNN/Train/
+Mode_CNN/Valid/
+Mode_CNN/Test/
+
+# Checkpoints intermédiaires d'entraînement (~517 Mo)
+Mode_CNN/model_epoch_*.h5
