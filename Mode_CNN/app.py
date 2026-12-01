@@ -782,7 +782,6 @@ if "test_sample_idx" not in st.session_state:
 n_classes_display = len(class_indices) if class_indices else 38
 st.markdown(textwrap.dedent(f"""
 <div class="hero-banner">
-<div class="hero-top-pill">Master 2 Intelligence Artificielle • Plateforme de Télémédecine Végétale</div>
 <div class="hero-title">🌿 AgriVision AI — Diagnostic & Sévérité Foliaire</div>
 <div class="hero-subtitle">
 Système hybride combinant un réseau convolutif <strong>MobileNet (Transfer Learning & Fine-Tuning)</strong> pour l'identification

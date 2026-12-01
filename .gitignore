@@ -9,9 +9,10 @@ __pycache__/
 *$py.class
 .ipynb_checkpoints/
 
-# Fichiers temporaires Office / Word
+# Fichiers temporaires Office / Word & rapports locaux
 ~$*
 *.tmp
+*.docx
 
 # Dataset PlantVillage (54 305 images / ~811 Mo)
 Mode_CNN/Train/
